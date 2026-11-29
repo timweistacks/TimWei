@@ -1,7 +1,7 @@
 # Current Summary
 
-- Generated on: 2026-11-28
-- Snapshot date: 2026-11-28
+- Generated on: 2026-11-29
+- Snapshot date: 2026-11-29
 - Purpose: portable summary for future AI review and handoff.
 
 ## Current State
