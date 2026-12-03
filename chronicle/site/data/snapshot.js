@@ -240,15 +240,15 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
   "capital_summary": {
     "cash_twd": 0.0,
     "cash_usd": 10547.2,
-    "cash_usd_twd": 347667.37,
+    "cash_usd_twd": 347382.59,
     "contract_principal_twd": 1350000.0,
-    "deployment_ratio_pct": 73.46,
-    "investment_mv_twd": 962166.17,
-    "liquid_assets_twd": 347667.37,
+    "deployment_ratio_pct": 73.62,
+    "investment_mv_twd": 969215.04,
+    "liquid_assets_twd": 347382.59,
     "loan_outstanding_twd": 1253169.0,
     "net_to_account_twd": 1340970.0,
-    "net_worth_twd": 56664.54,
-    "project_assets_twd": 1309833.54,
+    "net_worth_twd": 63428.63,
+    "project_assets_twd": 1316597.63,
     "setup_cost_twd": 9030.0
   },
   "capital_deployed_chart": {
@@ -416,7 +416,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "datasets": [
       {
@@ -452,6 +453,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           35823.96,
           37024.21,
           37024.21,
+          40188.77,
           40188.77,
           40188.77,
           40188.77,
@@ -756,7 +758,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           28355.580669,
           28638.409473,
           29079.080048,
-          29189.276773
+          29245.274157,
+          29427.223074
         ]
       }
     ],
@@ -890,8 +893,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "peak_investment_value_twd": null,
     "trigger_drawdown_from_peak_pct": 0.2,
     "effective_peak_nav_index": 110.0279,
-    "current_position_nav_index": 99.0695,
-    "current_vs_peak_pct": 9.96,
+    "current_position_nav_index": 99.8771,
+    "current_vs_peak_pct": 9.23,
     "trigger_nav_index": 88.0223
   },
   "errors": [],
@@ -994,7 +997,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "usd_amount": 3164.56
     }
   ],
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "income_events": {
     "schema_version": 1,
     "summary_note_en": "Income events record dividends, distributions, withholding taxes, and where the cash went next. Keep this separate from trade history.",
@@ -1943,16 +1946,16 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
   },
   "investment_cost": {
     "historical_cost_twd": 972639.98,
-    "current_fx_equivalent_twd": 1011229.72,
+    "current_fx_equivalent_twd": 1010401.41,
     "invested_usd": 30677.72,
     "matched_flow_count": 30,
     "unmatched_flow_count": 0,
     "historical_fx_rate_avg": 31.6107,
     "twd_cost_method": "historical_fx_log",
-    "unrealized_pnl_twd": -10473.81
+    "unrealized_pnl_twd": -3424.94
   },
-  "investment_mv_twd": 962166.17,
-  "investment_mv_usd": 29189.2768,
+  "investment_mv_twd": 969215.04,
+  "investment_mv_usd": 29427.2231,
   "liabilities": {
     "loan_next_due_amount_twd": 18765.0,
     "loan_next_due_date": "2026-12-13",
@@ -2152,7 +2155,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "datasets": [
       {
@@ -2322,7 +2326,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           96.2399,
           97.1998,
           98.6954,
-          99.0695
+          99.2595,
+          99.8771
         ]
       },
       {
@@ -2492,7 +2497,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           105.4955,
           106.1618,
           107.0497,
-          107.2388
+          107.0222,
+          107.0686
         ]
       },
       {
@@ -2540,7 +2546,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           118.7195,
           112.5503,
           113.08,
-          112.4307,
+          112.4306,
           108.8077,
           112.499,
           113.6611,
@@ -2548,7 +2554,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           116.2758,
           113.3877,
           115.5409,
-          114.8403,
+          114.8402,
           111.5591,
           111.4016,
           111.3844,
@@ -2662,20 +2668,21 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           106.5946,
           107.6066,
           109.6475,
-          109.9691
+          109.5446,
+          109.5618
         ]
       }
     ]
   },
-  "nav_history_days": 163,
+  "nav_history_days": 164,
   "nav_summary": {
     "cumulative_invested_usd": 30677.72,
     "invested_basis": "flows",
-    "mv_usd": 29189.276773,
-    "mv_as_of": "2026-12-02",
-    "nav_index_100": 99.0695,
+    "mv_usd": 29427.223074,
+    "mv_as_of": "2026-12-03",
+    "nav_index_100": 99.8771,
     "unrealized_pnl_usd": null,
-    "position_mv_usd": 29189.2768,
+    "position_mv_usd": 29427.2231,
     "ledger_cash_usd": 10547.2,
     "nav_funding_usd": 40188.77,
     "nav_index_basis": "unit_fund_deployed_on_trade",
@@ -2693,42 +2700,42 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "ready": true,
       "interval": {
         "from_date": "2026-04-14T22:07:04",
-        "to_date": "2026-12-02",
-        "nav_pct": -0.9305,
-        "spy_pct": 7.2388,
-        "excess_pct_points": -8.1693
+        "to_date": "2026-12-03",
+        "nav_pct": -0.1229,
+        "spy_pct": 7.0686,
+        "excess_pct_points": -7.1915
       },
       "prior_row": {
-        "prior_date": "2026-12-01",
-        "last_date": "2026-12-02",
-        "nav_1d_pct": 0.379,
-        "spy_1d_pct": 0.1766,
-        "excess_pct_points": 0.2024,
-        "mv_usd_prior": 39626.280048,
-        "mv_usd_last": 39736.476773,
-        "mv_usd_delta": 110.1967,
-        "mv_usd_pct": 0.2781
+        "prior_date": "2026-12-02",
+        "last_date": "2026-12-03",
+        "nav_1d_pct": 0.6222,
+        "spy_1d_pct": 0.0434,
+        "excess_pct_points": 0.5788,
+        "mv_usd_prior": 39792.474157,
+        "mv_usd_last": 39974.423074,
+        "mv_usd_delta": 181.9489,
+        "mv_usd_pct": 0.4572
       }
     },
     "sso_nav_benchmark_stats": {
       "ready": true,
       "interval": {
         "from_date": "2026-04-14T22:07:04",
-        "to_date": "2026-12-02",
-        "nav_pct": -0.9305,
-        "spy_pct": 9.9691,
-        "excess_pct_points": -10.8996
+        "to_date": "2026-12-03",
+        "nav_pct": -0.1229,
+        "spy_pct": 9.5618,
+        "excess_pct_points": -9.6847
       },
       "prior_row": {
-        "prior_date": "2026-12-01",
-        "last_date": "2026-12-02",
-        "nav_1d_pct": 0.379,
-        "spy_1d_pct": 0.2933,
-        "excess_pct_points": 0.0857,
-        "mv_usd_prior": 39626.280048,
-        "mv_usd_last": 39736.476773,
-        "mv_usd_delta": 110.1967,
-        "mv_usd_pct": 0.2781
+        "prior_date": "2026-12-02",
+        "last_date": "2026-12-03",
+        "nav_1d_pct": 0.6222,
+        "spy_1d_pct": 0.0157,
+        "excess_pct_points": 0.6065,
+        "mv_usd_prior": 39792.474157,
+        "mv_usd_last": 39974.423074,
+        "mv_usd_delta": 181.9489,
+        "mv_usd_pct": 0.4572
       }
     },
     "first_trade_at": "2026-04-14T22:07:04",
@@ -2736,19 +2743,19 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "nav_model": "equity_cash_ledger",
     "ledger_cash_seed_usd": -899.88,
     "nav_cash_includes_fx": true,
-    "equity_plus_cash_usd": 39736.48
+    "equity_plus_cash_usd": 39974.42
   },
   "net_worth": {
-    "assets_twd": 1309833.54,
-    "cash_total_twd": 347667.37,
+    "assets_twd": 1316597.63,
+    "cash_total_twd": 347382.59,
     "cash_usd_omitted": false,
-    "investment_positions_twd": 962166.17,
+    "investment_positions_twd": 969215.04,
     "liabilities_twd": 1253169.0,
-    "net_worth_twd": 56664.54
+    "net_worth_twd": 63428.63
   },
   "net_worth_note_zh": null,
   "overview": {
-    "assets_twd": 1309833.54,
+    "assets_twd": 1316597.63,
     "broker_cash_plus_boxx_mv_usd": 10547.2,
     "broker_cash_plus_cash_like_mv_usd": 10547.2,
     "boxx_market_value_usd": 0.0,
@@ -2757,11 +2764,11 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "BOXX"
     ],
     "cash_like_note_zh": "券商 USD 餘額（目前現金部位）+ BOXX 市值（僅在實際持有 BOXX 時計入）；NAV 綠線與 SPY 影子僅跟權益型 ETF 買賣，不含閒置現金與 BOXX。",
-    "investment_mv_twd": 962166.17,
+    "investment_mv_twd": 969215.04,
     "liabilities_twd": 1253169.0,
     "loan_next_due_amount_twd": 18765.0,
     "loan_next_due_date": "2026-12-13",
-    "net_worth_twd": 56664.54,
+    "net_worth_twd": 63428.63,
     "phase_id": "phase-g",
     "phase_range": {
       "from": "2026-09-02",
@@ -2770,12 +2777,12 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "project_buckets_note_zh": "",
     "project_buckets_total_twd": 0,
     "rebalance_needed": false,
-    "usd_twd": 32.9630012512207,
+    "usd_twd": 32.93600082397461,
     "usd_twd_source": "yahoo"
   },
   "platform_note_zh": "",
   "portfolio_view": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "buy_fee_policy": {
       "active": true,
       "broker_fee_usd_per_trade": 3.0,
@@ -2829,10 +2836,10 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         }
       ]
     },
-    "positions_mv_usd_for_targets": 29189.2768,
+    "positions_mv_usd_for_targets": 29427.2231,
     "rebalance_actions": [],
-    "rebalance_denominator_twd": 1309833.53,
-    "rebalance_denominator_usd": 39736.4768,
+    "rebalance_denominator_twd": 1316597.63,
+    "rebalance_denominator_usd": 39974.4231,
     "rebalance_needed": false,
     "sleeves": [
       {
@@ -2840,18 +2847,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 12.0,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 14.78,
+        "current_pct": 14.63,
         "current_units": 202.0,
-        "delta_mv_twd": 2944.96,
-        "delta_mv_usd": 89.3414,
-        "last_twd": 958.07,
-        "last_usd": 29.065,
+        "delta_mv_twd": 4816.68,
+        "delta_mv_usd": 146.2437,
+        "last_twd": 953.83,
+        "last_usd": 28.96,
         "listed": true,
-        "mv_twd": 193530.07,
-        "mv_usd": 5871.1301,
+        "mv_twd": 192672.96,
+        "mv_usd": 5849.9198,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 196475.03,
-        "target_mv_usd": 5960.4715,
+        "target_mv_twd": 197489.65,
+        "target_mv_usd": 5996.1635,
         "status": "ok",
         "symbol": "RSSB",
         "trade_side": "hold",
@@ -2864,18 +2871,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 19.2,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 25.22,
+        "current_pct": 25.07,
         "current_units": 303.0,
-        "delta_mv_twd": -15986.09,
-        "delta_mv_usd": -484.9708,
-        "last_twd": 1090.25,
-        "last_usd": 33.075,
+        "delta_mv_twd": -14142.03,
+        "delta_mv_usd": -429.3791,
+        "last_twd": 1089.52,
+        "last_usd": 33.08,
         "listed": true,
-        "mv_twd": 330346.14,
-        "mv_usd": 10021.7252,
+        "mv_twd": 330125.46,
+        "mv_usd": 10023.2406,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 314360.05,
-        "target_mv_usd": 9536.7544,
+        "target_mv_twd": 315983.43,
+        "target_mv_usd": 9593.8615,
         "status": "ok",
         "symbol": "RSST",
         "trade_side": "hold",
@@ -2888,18 +2895,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 7.2,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 9.4,
+        "current_pct": 9.31,
         "current_units": 149.0,
-        "delta_mv_twd": -5187.03,
-        "delta_mv_usd": -157.3592,
-        "last_twd": 825.99,
-        "last_usd": 25.058,
+        "delta_mv_twd": -4094.66,
+        "delta_mv_usd": -124.3218,
+        "last_twd": 822.74,
+        "last_usd": 24.98,
         "listed": true,
-        "mv_twd": 123072.05,
-        "mv_usd": 3733.6421,
+        "mv_twd": 122588.45,
+        "mv_usd": 3722.0199,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 117885.02,
-        "target_mv_usd": 3576.2829,
+        "target_mv_twd": 118493.79,
+        "target_mv_usd": 3597.6981,
         "status": "ok",
         "symbol": "RSSY",
         "trade_side": "hold",
@@ -2912,18 +2919,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 12.0,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 15.21,
+        "current_pct": 15.16,
         "current_units": 299.0,
-        "delta_mv_twd": -2812.02,
-        "delta_mv_usd": -85.3083,
-        "last_twd": 666.51,
-        "last_usd": 20.22,
+        "delta_mv_twd": -2076.34,
+        "delta_mv_usd": -63.0417,
+        "last_twd": 667.44,
+        "last_usd": 20.2649,
         "listed": true,
-        "mv_twd": 199287.05,
-        "mv_usd": 6045.7798,
+        "mv_twd": 199565.99,
+        "mv_usd": 6059.2052,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 196475.03,
-        "target_mv_usd": 5960.4715,
+        "target_mv_twd": 197489.65,
+        "target_mv_usd": 5996.1635,
         "status": "ok",
         "symbol": "RSIT",
         "trade_side": "hold",
@@ -2936,18 +2943,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 5.6,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 5.75,
+        "current_pct": 6.22,
         "current_units": 91.0,
-        "delta_mv_twd": 16307.57,
-        "delta_mv_usd": 494.7235,
-        "last_twd": 828.36,
-        "last_usd": 25.13,
+        "delta_mv_twd": 10249.01,
+        "delta_mv_usd": 311.1796,
+        "last_twd": 900.14,
+        "last_usd": 27.33,
         "listed": true,
-        "mv_twd": 75380.78,
-        "mv_usd": 2286.8299,
+        "mv_twd": 81912.82,
+        "mv_usd": 2487.03,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 91688.35,
-        "target_mv_usd": 2781.5534,
+        "target_mv_twd": 92161.83,
+        "target_mv_usd": 2798.2096,
         "status": "ok",
         "symbol": "WQTM",
         "trade_side": "hold",
@@ -2960,18 +2967,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 4.0,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 3.1,
+        "current_pct": 3.22,
         "current_units": 44.0,
-        "delta_mv_twd": 24941.59,
-        "delta_mv_usd": 756.6542,
-        "last_twd": 921.59,
-        "last_usd": 27.9584,
+        "delta_mv_twd": 23480.52,
+        "delta_mv_usd": 712.9136,
+        "last_twd": 962.49,
+        "last_usd": 29.2229,
         "listed": true,
-        "mv_twd": 40550.08,
-        "mv_usd": 1230.1696,
+        "mv_twd": 42349.36,
+        "mv_usd": 1285.8076,
         "recommendation_mode": "fee_suppressed",
-        "target_mv_twd": 65491.68,
-        "target_mv_usd": 1986.8238,
+        "target_mv_twd": 65829.88,
+        "target_mv_usd": 1998.7212,
         "status": "low",
         "symbol": "WDIG",
         "trade_side": "hold",
@@ -2984,18 +2991,18 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "band_low_pct": 20.0,
         "buy_fee_min_notional_usd": null,
         "buy_fee_pct_if_traded": null,
-        "current_pct": 26.54,
+        "current_pct": 26.38,
         "current_units": 0.0,
-        "delta_mv_twd": -20208.98,
-        "delta_mv_usd": -613.0808,
+        "delta_mv_twd": -18233.18,
+        "delta_mv_usd": -553.5942,
         "last_twd": null,
         "last_usd": null,
         "listed": true,
-        "mv_twd": 347667.37,
+        "mv_twd": 347382.59,
         "mv_usd": 10547.2,
         "recommendation_mode": "in_band",
-        "target_mv_twd": 327458.38,
-        "target_mv_usd": 9934.1192,
+        "target_mv_twd": 329149.41,
+        "target_mv_usd": 9993.6058,
         "status": "ok",
         "symbol": "CASH_USD",
         "trade_side": "hold",
@@ -3004,8 +3011,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "yahoo_ticker": null
       }
     ],
-    "total_mv_twd": 962166.17,
-    "total_mv_usd": 29189.2768
+    "total_mv_twd": 969215.04,
+    "total_mv_usd": 29427.2231
   },
   "refresh_hint_zh": "",
   "rebalance_log": {
@@ -3312,83 +3319,83 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "listed": true,
       "symbol": "RSSB",
       "yahoo_ticker": "RSSB",
-      "last_usd": 29.065000534057617,
+      "last_usd": 28.959999084472656,
       "units": 202.0,
       "avg_entry_usd": 29.741139,
-      "unrealized_pnl_usd": -136.58,
-      "last_twd": 958.07
+      "unrealized_pnl_usd": -157.79,
+      "last_twd": 953.83
     },
     {
       "listed": true,
       "symbol": "RSIT",
       "yahoo_ticker": "RSIT",
-      "last_usd": 20.219999313354492,
+      "last_usd": 20.26490020751953,
       "units": 299.0,
       "avg_entry_usd": 20.568796,
-      "unrealized_pnl_usd": -104.29,
-      "last_twd": 666.51
+      "unrealized_pnl_usd": -90.86,
+      "last_twd": 667.44
     },
     {
       "listed": true,
       "symbol": "RSST",
       "yahoo_ticker": "RSST",
-      "last_usd": 33.07500076293945,
+      "last_usd": 33.08000183105469,
       "units": 303.0,
       "avg_entry_usd": 32.432673,
-      "unrealized_pnl_usd": 194.63,
-      "last_twd": 1090.25
+      "unrealized_pnl_usd": 196.14,
+      "last_twd": 1089.52
     },
     {
       "listed": true,
       "symbol": "RSSY",
       "yahoo_ticker": "RSSY",
-      "last_usd": 25.058000564575195,
+      "last_usd": 24.979999542236328,
       "units": 149.0,
       "avg_entry_usd": 24.839933,
-      "unrealized_pnl_usd": 32.49,
-      "last_twd": 825.99
+      "unrealized_pnl_usd": 20.87,
+      "last_twd": 822.74
     },
     {
       "listed": true,
       "symbol": "WQTM",
       "yahoo_ticker": "WQTM",
-      "last_usd": 25.1299991607666,
+      "last_usd": 27.329999923706055,
       "units": 91.0,
       "avg_entry_usd": 32.563077,
-      "unrealized_pnl_usd": -676.41,
-      "last_twd": 828.36
+      "unrealized_pnl_usd": -476.21,
+      "last_twd": 900.14
     },
     {
       "listed": true,
       "symbol": "WDIG",
       "yahoo_ticker": "WDIG",
-      "last_usd": 27.95840072631836,
+      "last_usd": 29.222900390625,
       "units": 44.0,
       "avg_entry_usd": 47.868182,
-      "unrealized_pnl_usd": -876.03,
-      "last_twd": 921.59
+      "unrealized_pnl_usd": -820.39,
+      "last_twd": 962.49
     },
     {
       "listed": true,
       "symbol": "BOXX",
       "yahoo_ticker": "BOXX",
-      "last_usd": 119.29000091552734,
+      "last_usd": 119.30999755859375,
       "units": 0.0,
       "avg_entry_usd": null,
       "unrealized_pnl_usd": null,
-      "last_twd": 3932.16,
+      "last_twd": 3929.59,
       "cash_like": true
     },
     {
       "symbol": "SPY",
       "yahoo_ticker": "SPY",
-      "last_usd": 740.35498046875,
+      "last_usd": 739.1799926757812,
       "benchmark": true
     },
     {
       "symbol": "SSO",
       "yahoo_ticker": "SSO",
-      "last_usd": 64.11750030517578,
+      "last_usd": 63.880001068115234,
       "benchmark": true
     }
   ],
@@ -3542,7 +3549,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
         "realized_pnl_usd": 64.24
       }
     ],
-    "total_realized_pnl_twd": 34668.18
+    "total_realized_pnl_twd": 34639.78
   },
   "rule_events": {
     "schema_version": 1,
@@ -3741,7 +3748,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "datasets": [
       {
@@ -3911,7 +3919,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           105.4955,
           106.1618,
           107.0497,
-          107.2388
+          107.0222,
+          107.0686
         ]
       },
       {
@@ -3959,7 +3968,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           118.7195,
           112.5503,
           113.08,
-          112.4307,
+          112.4306,
           108.8077,
           112.499,
           113.6611,
@@ -3967,7 +3976,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           116.2758,
           113.3877,
           115.5409,
-          114.8403,
+          114.8402,
           111.5591,
           111.4016,
           111.3844,
@@ -4081,7 +4090,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
           106.5946,
           107.6066,
           109.6475,
-          109.9691
+          109.5446,
+          109.5618
         ]
       }
     ]
@@ -4952,6 +4962,6 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       }
     ]
   },
-  "usd_twd": 32.9630012512207,
+  "usd_twd": 32.93600082397461,
   "usd_twd_source": "yahoo"
 };
