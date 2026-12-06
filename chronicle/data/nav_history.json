@@ -2783,5 +2783,22 @@
     "spy_shadow_index": 107.0686,
     "sso_shadow_index_equity_usd": 31928.3852,
     "sso_shadow_index": 109.5618
+  },
+  {
+    "date": "2026-12-04",
+    "mv_usd": 39458.20004,
+    "nav_index": 98.125,
+    "spy_close": 728.080017,
+    "spy_index": 106.4096,
+    "cumulative_invested_usd": 30677.72,
+    "position_mv_usd": 28911.00004,
+    "ledger_cash_usd": 10547.2,
+    "cash_like_mv_usd": 0.0,
+    "funding_usd": 40188.77,
+    "fund_units": 294.634456,
+    "spy_shadow_index_equity_usd": 31078.5886,
+    "spy_shadow_index": 105.4608,
+    "sso_shadow_index_equity_usd": 30973.7326,
+    "sso_shadow_index": 106.2859
   }
 ]
