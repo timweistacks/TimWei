@@ -245,9 +245,9 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "deployment_ratio_pct": 72.63,
     "investment_mv_twd": 924609.08,
     "liquid_assets_twd": 348443.61,
-    "loan_outstanding_twd": 1253169.0,
+    "loan_outstanding_twd": 1239039.0,
     "net_to_account_twd": 1340970.0,
-    "net_worth_twd": 19883.69,
+    "net_worth_twd": 34013.69,
     "project_assets_twd": 1273052.69,
     "setup_cost_twd": 9030.0
   },
@@ -1015,7 +1015,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
       "usd_amount": 3164.56
     }
   ],
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "income_events": {
     "schema_version": 1,
     "summary_note_en": "Income events record dividends, distributions, withholding taxes, and where the cash went next. Keep this separate from trade history.",
@@ -1977,15 +1977,15 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
   "liabilities": {
     "loan_next_due_amount_twd": 18765.0,
     "loan_next_due_date": "2026-12-13",
-    "loan_outstanding_twd": 1253169.0,
-    "net_worth_liabilities_twd": 1253169.0
+    "loan_outstanding_twd": 1239039.0,
+    "net_worth_liabilities_twd": 1239039.0
   },
   "loan": {
     "annual_nominal_rate": 0.045,
     "contract_principal_twd": 1350000.0,
     "cross_bank_fee_twd": 30.0,
-    "cumulative_interest_paid_twd": 34524.0,
-    "cumulative_principal_paid_twd": 96831.0,
+    "cumulative_interest_paid_twd": 39159.0,
+    "cumulative_principal_paid_twd": 110961.0,
     "fees_total_twd": 9030.0,
     "first_due_date": "2026-05-13",
     "handling_fee_twd": 9000.0,
@@ -1995,14 +1995,14 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "next_due_amount_twd": 18765.0,
     "next_due_date": "2026-12-13",
     "origin_date": "2026-04-13",
-    "outstanding_raw_twd": 1253169.0,
-    "outstanding_twd": 1253169.0,
-    "payments_assumed_count": 7,
+    "outstanding_raw_twd": 1239039.0,
+    "outstanding_twd": 1239039.0,
+    "payments_assumed_count": 8,
     "term_months": 84,
-    "next_due_interest_twd": 4635.0,
-    "next_due_period": 8,
-    "next_due_principal_twd": 14130.0,
-    "outstanding_after_next_due_twd": 1239039.0,
+    "next_due_interest_twd": 4736.0,
+    "next_due_period": 9,
+    "next_due_principal_twd": 14029.0,
+    "outstanding_after_next_due_twd": 1225010.0,
     "reminder": {
       "calendar_day": 13,
       "note_zh": "每月 13 日清晨扣款；需提醒（可接行事曆或手機，此處僅紀錄）。"
@@ -2792,8 +2792,8 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     "cash_total_twd": 348443.61,
     "cash_usd_omitted": false,
     "investment_positions_twd": 924609.08,
-    "liabilities_twd": 1253169.0,
-    "net_worth_twd": 19883.69
+    "liabilities_twd": 1239039.0,
+    "net_worth_twd": 34013.69
   },
   "net_worth_note_zh": null,
   "overview": {
@@ -2807,10 +2807,10 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
     ],
     "cash_like_note_zh": "券商 USD 餘額（目前現金部位）+ BOXX 市值（僅在實際持有 BOXX 時計入）；NAV 綠線與 SPY 影子僅跟權益型 ETF 買賣，不含閒置現金與 BOXX。",
     "investment_mv_twd": 924609.08,
-    "liabilities_twd": 1253169.0,
+    "liabilities_twd": 1239039.0,
     "loan_next_due_amount_twd": 18765.0,
     "loan_next_due_date": "2026-12-13",
-    "net_worth_twd": 19883.69,
+    "net_worth_twd": 34013.69,
     "phase_id": "phase-g",
     "phase_range": {
       "from": "2026-09-02",
@@ -2824,7 +2824,7 @@ window.__PERSONAL_LEDGER_SNAPSHOT__ = {
   },
   "platform_note_zh": "",
   "portfolio_view": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "buy_fee_policy": {
       "active": true,
       "broker_fee_usd_per_trade": 3.0,
