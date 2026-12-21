@@ -1,18 +1,18 @@
 # Current Summary
 
-- Generated on: 2026-12-20
-- Snapshot date: 2026-12-20
+- Generated on: 2026-12-21
+- Snapshot date: 2026-12-21
 - Purpose: portable summary for future AI review and handoff.
 
 ## Current State
 
-- Net worth: TWD 76,354
-- Market value: TWD 966,587 / USD 29,227.63
+- Net worth: TWD 75,559
+- Market value: TWD 966,002 / USD 29,227.63
 - Remaining liability: TWD 1,239,039
 - NAV index: 99.20
 - Unrealized PnL: USD —
-- Unrealized PnL in TWD view: TWD -6,053
-- Market vs debt: 78.01% market coverage
+- Unrealized PnL in TWD view: TWD -6,638
+- Market vs debt: 77.96% market coverage
 - Next loan payment: 2027-01-13 / TWD 18,765
 
 ## Capital Structure
