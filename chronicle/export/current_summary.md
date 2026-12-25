@@ -1,18 +1,18 @@
 # Current Summary
 
-- Generated on: 2026-12-24
-- Snapshot date: 2026-12-24
+- Generated on: 2026-12-25
+- Snapshot date: 2026-12-25
 - Purpose: portable summary for future AI review and handoff.
 
 ## Current State
 
-- Net worth: TWD nan
-- Market value: TWD nan / USD nan
+- Net worth: TWD 82,701
+- Market value: TWD 973,873 / USD 29,527.40
 - Remaining liability: TWD 1,239,039
-- NAV index: nan
+- NAV index: 100.22
 - Unrealized PnL: USD —
-- Unrealized PnL in TWD view: TWD nan
-- Market vs debt: nan% market coverage
+- Unrealized PnL in TWD view: TWD 1,233
+- Market vs debt: 78.60% market coverage
 - Next loan payment: 2027-01-13 / TWD 18,765
 
 ## Capital Structure
@@ -27,13 +27,13 @@
 
 ## Holdings
 
-- RSSB: 202.0000 units, last USD nan
-- RSIT: 299.0000 units, last USD nan
-- RSST: 303.0000 units, last USD nan
-- RSSY: 149.0000 units, last USD nan
-- WQTM: 91.0000 units, last USD nan
-- WDIG: 44.0000 units, last USD nan
-- BOXX: 0.0000 units, last USD nan
+- RSSB: 202.0000 units, last USD 29.00
+- RSIT: 299.0000 units, last USD 20.24
+- RSST: 303.0000 units, last USD 33.41
+- RSSY: 149.0000 units, last USD 25.55
+- WQTM: 91.0000 units, last USD 26.83
+- WDIG: 44.0000 units, last USD 28.32
+- BOXX: 0.0000 units, last USD 119.56
 
 ## Rules And Risk
 
@@ -47,7 +47,7 @@
 
 - Trades logged: 33
 - FX events logged: 12
-- NAV history days: 178
+- NAV history days: 179
 - Cash snapshots logged: 0 (missing)
 
 ## Missing Information

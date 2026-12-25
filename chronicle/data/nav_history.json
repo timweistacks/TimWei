@@ -44,7 +44,7 @@
     "fund_units": 313.494081,
     "spy_shadow_index_equity_usd": 31645.9181,
     "spy_shadow_index": 100.5459,
-    "sso_shadow_index_equity_usd": 32100.7032,
+    "sso_shadow_index_equity_usd": 32100.7011,
     "sso_shadow_index": 102.0041
   },
   {
@@ -112,7 +112,7 @@
     "fund_units": 60.975781,
     "spy_shadow_index_equity_usd": 6233.0052,
     "spy_shadow_index": 101.1406,
-    "sso_shadow_index_equity_usd": 6744.3959,
+    "sso_shadow_index_equity_usd": 6744.3954,
     "sso_shadow_index": 103.1621
   },
   {
@@ -248,7 +248,7 @@
     "fund_units": 60.975781,
     "spy_shadow_index_equity_usd": 6379.6939,
     "spy_shadow_index": 103.5209,
-    "sso_shadow_index_equity_usd": 7048.3272,
+    "sso_shadow_index_equity_usd": 7048.3276,
     "sso_shadow_index": 107.811
   },
   {
@@ -316,8 +316,8 @@
     "fund_units": 359.469887,
     "spy_shadow_index_equity_usd": 37489.4722,
     "spy_shadow_index": 105.091,
-    "sso_shadow_index_equity_usd": 38617.7594,
-    "sso_shadow_index": 110.9954
+    "sso_shadow_index_equity_usd": 38617.7639,
+    "sso_shadow_index": 110.9955
   },
   {
     "date": "2026-05-08",
@@ -350,7 +350,7 @@
     "fund_units": 359.469887,
     "spy_shadow_index_equity_usd": 37885.08,
     "spy_shadow_index": 106.2,
-    "sso_shadow_index_equity_usd": 39405.7628,
+    "sso_shadow_index_equity_usd": 39405.7583,
     "sso_shadow_index": 113.2603
   },
   {
@@ -367,7 +367,7 @@
     "fund_units": 359.469887,
     "spy_shadow_index_equity_usd": 37827.6869,
     "spy_shadow_index": 106.0391,
-    "sso_shadow_index_equity_usd": 39299.1165,
+    "sso_shadow_index_equity_usd": 39299.112,
     "sso_shadow_index": 112.9538
   },
   {
@@ -401,7 +401,7 @@
     "fund_units": 359.469887,
     "spy_shadow_index_equity_usd": 38339.6199,
     "spy_shadow_index": 107.4741,
-    "sso_shadow_index_equity_usd": 40347.7968,
+    "sso_shadow_index_equity_usd": 40347.8013,
     "sso_shadow_index": 115.9679
   },
   {
@@ -435,7 +435,7 @@
     "fund_units": 359.469887,
     "spy_shadow_index_equity_usd": 37851.7726,
     "spy_shadow_index": 106.1066,
-    "sso_shadow_index_equity_usd": 39287.2614,
+    "sso_shadow_index_equity_usd": 39287.2659,
     "sso_shadow_index": 112.9197
   },
   {
@@ -622,7 +622,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 43112.3004,
     "spy_shadow_index": 108.3461,
-    "sso_shadow_index_equity_usd": 45436.0623,
+    "sso_shadow_index_equity_usd": 45436.0572,
     "sso_shadow_index": 117.4835
   },
   {
@@ -656,7 +656,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42158.3032,
     "spy_shadow_index": 105.9486,
-    "sso_shadow_index_equity_usd": 43374.6795,
+    "sso_shadow_index_equity_usd": 43374.6745,
     "sso_shadow_index": 112.1534
   },
   {
@@ -690,7 +690,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42129.7205,
     "spy_shadow_index": 105.8767,
-    "sso_shadow_index_equity_usd": 43328.5819,
+    "sso_shadow_index_equity_usd": 43328.5718,
     "sso_shadow_index": 112.0342
   },
   {
@@ -741,7 +741,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42398.3732,
     "spy_shadow_index": 106.5519,
-    "sso_shadow_index_equity_usd": 43802.7666,
+    "sso_shadow_index_equity_usd": 43802.7616,
     "sso_shadow_index": 113.2603
   },
   {
@@ -758,7 +758,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 43146.0227,
     "spy_shadow_index": 108.4308,
-    "sso_shadow_index_equity_usd": 45324.1,
+    "sso_shadow_index_equity_usd": 45324.1051,
     "sso_shadow_index": 117.194
   },
   {
@@ -843,8 +843,8 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42039.4027,
     "spy_shadow_index": 105.6498,
-    "sso_shadow_index_equity_usd": 42992.6951,
-    "sso_shadow_index": 111.1657
+    "sso_shadow_index_equity_usd": 42992.7002,
+    "sso_shadow_index": 111.1658
   },
   {
     "date": "2026-06-24",
@@ -877,7 +877,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42080.6638,
     "spy_shadow_index": 105.7535,
-    "sso_shadow_index_equity_usd": 42925.3882,
+    "sso_shadow_index_equity_usd": 42925.3933,
     "sso_shadow_index": 110.9917
   },
   {
@@ -945,7 +945,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42737.4009,
     "spy_shadow_index": 107.4039,
-    "sso_shadow_index_equity_usd": 44350.741,
+    "sso_shadow_index_equity_usd": 44350.7359,
     "sso_shadow_index": 114.6772
   },
   {
@@ -996,7 +996,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42849.1566,
     "spy_shadow_index": 107.6848,
-    "sso_shadow_index_equity_usd": 44535.506,
+    "sso_shadow_index_equity_usd": 44535.501,
     "sso_shadow_index": 115.155
   },
   {
@@ -1013,7 +1013,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42716.7756,
     "spy_shadow_index": 107.3521,
-    "sso_shadow_index_equity_usd": 44231.957,
+    "sso_shadow_index_equity_usd": 44231.962,
     "sso_shadow_index": 114.3701
   },
   {
@@ -1064,7 +1064,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42932.8221,
     "spy_shadow_index": 107.895,
-    "sso_shadow_index_equity_usd": 44654.2799,
+    "sso_shadow_index_equity_usd": 44654.285,
     "sso_shadow_index": 115.4621
   },
   {
@@ -1098,7 +1098,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 43256.0335,
     "spy_shadow_index": 108.7073,
-    "sso_shadow_index_equity_usd": 45307.5719,
+    "sso_shadow_index_equity_usd": 45307.5668,
     "sso_shadow_index": 117.1513
   },
   {
@@ -1115,7 +1115,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 43021.6448,
     "spy_shadow_index": 108.1183,
-    "sso_shadow_index_equity_usd": 44839.05,
+    "sso_shadow_index_equity_usd": 44839.045,
     "sso_shadow_index": 115.9398
   },
   {
@@ -1132,7 +1132,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42595.8524,
     "spy_shadow_index": 107.0482,
-    "sso_shadow_index_equity_usd": 43895.4174,
+    "sso_shadow_index_equity_usd": 43895.4123,
     "sso_shadow_index": 113.4999
   },
   {
@@ -1149,7 +1149,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42527.0886,
     "spy_shadow_index": 106.8754,
-    "sso_shadow_index_equity_usd": 43770.0443,
+    "sso_shadow_index_equity_usd": 43770.0393,
     "sso_shadow_index": 113.1757
   },
   {
@@ -1166,7 +1166,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42881.82,
     "spy_shadow_index": 107.7669,
-    "sso_shadow_index_equity_usd": 44502.5155,
+    "sso_shadow_index_equity_usd": 44502.5105,
     "sso_shadow_index": 115.0697
   },
   {
@@ -1217,7 +1217,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42345.9956,
     "spy_shadow_index": 106.4203,
-    "sso_shadow_index_equity_usd": 43334.513,
+    "sso_shadow_index_equity_usd": 43334.5181,
     "sso_shadow_index": 112.0496
   },
   {
@@ -1251,7 +1251,7 @@
     "fund_units": 401.209287,
     "spy_shadow_index_equity_usd": 42456.5975,
     "spy_shadow_index": 106.6982,
-    "sso_shadow_index_equity_usd": 43539.0804,
+    "sso_shadow_index_equity_usd": 43539.0855,
     "sso_shadow_index": 112.5785
   },
   {
@@ -1353,7 +1353,7 @@
     "fund_units": 392.585039,
     "spy_shadow_index_equity_usd": 43182.4038,
     "spy_shadow_index": 110.8647,
-    "sso_shadow_index_equity_usd": 45958.7225,
+    "sso_shadow_index_equity_usd": 45958.7175,
     "sso_shadow_index": 121.3487
   },
   {
@@ -1387,7 +1387,7 @@
     "fund_units": 392.585039,
     "spy_shadow_index_equity_usd": 43377.0604,
     "spy_shadow_index": 111.3645,
-    "sso_shadow_index_equity_usd": 46320.5979,
+    "sso_shadow_index_equity_usd": 46320.6028,
     "sso_shadow_index": 122.3042
   },
   {
@@ -1455,7 +1455,7 @@
     "fund_units": 392.585039,
     "spy_shadow_index_equity_usd": 43636.2248,
     "spy_shadow_index": 112.0298,
-    "sso_shadow_index_equity_usd": 46863.4208,
+    "sso_shadow_index_equity_usd": 46863.4159,
     "sso_shadow_index": 123.7374
   },
   {
@@ -1489,7 +1489,7 @@
     "fund_units": 392.585039,
     "spy_shadow_index_equity_usd": 43343.9645,
     "spy_shadow_index": 111.2795,
-    "sso_shadow_index_equity_usd": 46204.2794,
+    "sso_shadow_index_equity_usd": 46204.2843,
     "sso_shadow_index": 121.997
   },
   {
@@ -1608,7 +1608,7 @@
     "fund_units": 372.941346,
     "spy_shadow_index_equity_usd": 40868.9846,
     "spy_shadow_index": 110.3304,
-    "sso_shadow_index_equity_usd": 43230.6479,
+    "sso_shadow_index_equity_usd": 43230.6432,
     "sso_shadow_index": 119.7107
   },
   {
@@ -1659,7 +1659,7 @@
     "fund_units": 314.152555,
     "spy_shadow_index_equity_usd": 34643.4957,
     "spy_shadow_index": 110.4701,
-    "sso_shadow_index_equity_usd": 37053.9866,
+    "sso_shadow_index_equity_usd": 37053.9825,
     "sso_shadow_index": 119.9325
   },
   {
@@ -1676,8 +1676,8 @@
     "fund_units": 294.634456,
     "spy_shadow_index_equity_usd": 32331.1386,
     "spy_shadow_index": 109.7111,
-    "sso_shadow_index_equity_usd": 34463.3117,
-    "sso_shadow_index": 118.2604
+    "sso_shadow_index_equity_usd": 34463.3079,
+    "sso_shadow_index": 118.2603
   },
   {
     "date": "2026-09-02",
@@ -1710,7 +1710,7 @@
     "fund_units": 294.634456,
     "spy_shadow_index_equity_usd": 32814.5492,
     "spy_shadow_index": 111.3515,
-    "sso_shadow_index_equity_usd": 35487.6125,
+    "sso_shadow_index_equity_usd": 35487.6163,
     "sso_shadow_index": 121.7752
   },
   {
@@ -1778,7 +1778,7 @@
     "fund_units": 294.634456,
     "spy_shadow_index_equity_usd": 32163.4962,
     "spy_shadow_index": 109.1422,
-    "sso_shadow_index_equity_usd": 34060.5537,
+    "sso_shadow_index_equity_usd": 34060.5499,
     "sso_shadow_index": 116.8783
   },
   {
@@ -1846,7 +1846,7 @@
     "fund_units": 294.634456,
     "spy_shadow_index_equity_usd": 32003.0654,
     "spy_shadow_index": 108.5978,
-    "sso_shadow_index_equity_usd": 33697.5647,
+    "sso_shadow_index_equity_usd": 33697.5685,
     "sso_shadow_index": 115.6327
   },
   {
@@ -1897,7 +1897,7 @@
     "fund_units": 294.634456,
     "spy_shadow_index_equity_usd": 32910.0735,
     "spy_shadow_index": 111.6756,
-    "sso_shadow_index_equity_usd": 35577.1147,
+    "sso_shadow_index_equity_usd": 35577.1185,
     "sso_shadow_index": 122.0824
   },
   {
@@ -3007,12 +3007,12 @@
   },
   {
     "date": "2026-12-23",
-    "mv_usd": NaN,
-    "nav_index": NaN,
+    "mv_usd": 39969.850242,
+    "nav_index": 99.8615,
     "spy_close": 734.440002,
     "spy_index": 107.6891,
     "cumulative_invested_usd": 30677.72,
-    "position_mv_usd": NaN,
+    "position_mv_usd": 29422.650242,
     "ledger_cash_usd": 10547.2,
     "cash_like_mv_usd": 0.0,
     "funding_usd": 40188.77,
@@ -3021,5 +3021,22 @@
     "spy_shadow_index": 106.382,
     "sso_shadow_index_equity_usd": 31423.5678,
     "sso_shadow_index": 107.8295
+  },
+  {
+    "date": "2026-12-24",
+    "mv_usd": 40074.600833,
+    "nav_index": 100.2171,
+    "spy_close": 740.22998,
+    "spy_index": 108.5381,
+    "cumulative_invested_usd": 30677.72,
+    "position_mv_usd": 29527.400833,
+    "ledger_cash_usd": 10547.2,
+    "cash_like_mv_usd": 0.0,
+    "funding_usd": 40188.77,
+    "fund_units": 294.634456,
+    "spy_shadow_index_equity_usd": 31597.218,
+    "spy_shadow_index": 107.2207,
+    "sso_shadow_index_equity_usd": 31883.4015,
+    "sso_shadow_index": 109.4074
   }
 ]
